@@ -1,0 +1,36 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments and build output
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.coverage
+htmlcov/
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+
+# Secrets. Do not upload these.
+id_ed25519
+id_ed25519.pub
+*.pem
+
+# Course PDFs. Local reading only.
+reference/
+
+# Local upload pack. Not part of the repository.
+_UPLOAD/
