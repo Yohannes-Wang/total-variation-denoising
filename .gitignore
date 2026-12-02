@@ -20,6 +20,7 @@ htmlcov/
 # Editor and OS files
 .idea/
 .vscode/
+.cursorrules
 .DS_Store
 Thumbs.db
 *.log
