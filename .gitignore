@@ -32,5 +32,5 @@ id_ed25519.pub
 # Course PDFs. Local reading only.
 reference/
 
-# Local upload pack. Not part of the repository.
+# Upload to blackboard. Not part of the repository.
 _UPLOAD/
